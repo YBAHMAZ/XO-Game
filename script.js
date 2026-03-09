@@ -77,7 +77,7 @@ function createChildren() {
 
 	selectPlayer.innerHTML = `'${inpPlayers[0].value}' Choose:`;
 	selectPlayer.style.color = "#fff";
-	selectPlayer.style.fontSize = "30px";
+	selectPlayer.style.fontSize = "25px";
 	symbols[0].className = `symbol`;
 	symbols[0].innerHTML = `X`;
 	symbols[0].style.color = "#f00";
