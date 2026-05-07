@@ -1,1 +1,1 @@
-XO Game Offline
+https://ybahmaz.github.io/XO-Game/
