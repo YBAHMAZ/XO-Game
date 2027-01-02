@@ -26,5 +26,6 @@ export class Room {
 	players: Player[];
 	status: RoomStatus;
 	game: GameState | null;
+	rematchVotes: Set<string>
 	createdAt: Date;
 }
