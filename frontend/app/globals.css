@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+	--background: #2A314E;
+	--foreground: #dddddd;
+
+	--button-background: #eeeeee;
+	--button-hover: #dddddd;
+	--button-border: #666666;
+
+	--cell-background: #808080;
+
+	--player-x: #ff0000;
+	--player-o: #00ff00;
+
+	--popup-background: #eeeeee;
+	--overlay: #1e212dba;
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+
+	--color-button: var(--button-background);
+	--color-button-hover: var(--button-hover);
+	--color-button-border: var(--button-border);
+
+	--color-cell: var(--cell-background);
+
+	--color-player-x: var(--player-x);
+	--color-player-o: var(--player-o);
+
+	--color-popup: var(--popup-background);
+	--color-overlay: var(--overlay);
+
+	--font-sans: var(--font-comic);
+}
+
+body {
+	min-height: 100vh;
+	background-color: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-comic), system-ui;
+}

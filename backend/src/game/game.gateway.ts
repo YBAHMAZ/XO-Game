@@ -7,7 +7,11 @@ import { JoinRoomDto } from "../room/dto/join-room.dto.js";
 import { GameService } from "./game.service.js";
 import { MakeMoveDto } from "./dto/make-move.dto.js";
 
-@WebSocketGateway()
+@WebSocketGateway({
+	cors: {
+		origin: 'http://localhost:3000',
+	}
+})
 @UsePipes(new ValidationPipe({
 	whitelist: true,
 	forbidNonWhitelisted: true,
@@ -71,6 +75,7 @@ export class GameGateway implements OnGatewayConnection, OnGatewayDisconnect {
 		const game = this.gameService.startGame(room);
 
 		client.to(room.id).emit('player-joined', {
+			socketId: client.id,
 			username: dto.username,
 			symbol: 'O'
 		});
